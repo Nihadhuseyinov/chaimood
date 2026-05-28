@@ -1,0 +1,8 @@
+{
+  "name": "ChaiMood Baku",
+  "description": "Köhnə Bakı koloritini və müasir çay mədəniyyətini birləşdirən eksklüziv çay evi və restoran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
